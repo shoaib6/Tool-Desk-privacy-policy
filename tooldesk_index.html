@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ToolDesk privacy policy for document scanning, PDF, image, text and QR tools.">
+  <title>ToolDesk Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202044;
+      --muted: #515776;
+      --line: #dfe1f1;
+      --accent: #4938c7;
+      --paper: #fff;
+      --bg: #f3f3fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid #7365ff; outline-offset: 4px; }
+    .hero {
+      background: linear-gradient(120deg, #392492 0%, #235dcf 58%, #0089b7 100%);
+      color: white;
+      padding: 30px 24px 82px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border: 1px solid #ffffff30;
+      border-radius: 50%;
+      right: -100px;
+      top: -160px;
+      box-shadow: 0 0 0 35px #ffffff0c, 0 0 0 70px #ffffff0c, 0 0 0 105px #ffffff0c;
+      pointer-events: none;
+    }
+    .wrap { width: min(940px, 100%); margin: 0 auto; position: relative; z-index: 1; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 750; font-size: 21px; }
+    .mark {
+      width: 42px; height: 42px; border-radius: 13px;
+      background: linear-gradient(145deg, #7754fa, #009bef);
+      display: grid; place-items: center;
+    }
+    .mark svg { width: 32px; height: 32px; }
+    h1 { font-size: clamp(2.15rem, 6vw, 3.6rem); line-height: 1.12; margin: 34px 0 10px; letter-spacing: -.045em; }
+    .hero p { margin: 0; color: #f0efff; font-size: 1.05rem; }
+    main { width: min(988px, 100%); padding: 0 24px 40px; margin: -43px auto 0; position: relative; }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 22px;
+      padding: clamp(22px, 5vw, 46px); box-shadow: 0 12px 35px #25204e0d;
+    }
+    .date { color: var(--muted); font-size: .9rem; margin: 0 0 20px; }
+    .intro { font-size: 1.08rem; margin-top: 0; }
+    nav {
+      display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 30px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--line);
+    }
+    nav a {
+      background: #f0edff; color: #392a9e; border-radius: 20px;
+      padding: 5px 13px; font-size: .86rem; text-decoration: none; font-weight: 600;
+    }
+    section { scroll-margin-top: 20px; margin: 28px 0; }
+    h2 { font-size: 1.32rem; line-height: 1.3; margin: 0 0 9px; letter-spacing: -.02em; }
+    p { margin: 0 0 10px; }
+    ul { margin: 8px 0 12px; padding-left: 23px; }
+    li { margin: 5px 0; }
+    .contact { padding: 20px; border: 1px solid #d9d4ff; border-radius: 15px; background: #f5f3ff; }
+    footer { text-align: center; color: var(--muted); font-size: .87rem; margin: 22px 0 0; }
+    @media (max-width: 520px) {
+      .hero { padding-left: 18px; padding-right: 18px; }
+      main { padding-left: 12px; padding-right: 12px; }
+      .card { border-radius: 18px; }
+    }
+    @media print {
+      body, .hero, .card { background: white; color: black; box-shadow: none; }
+      .hero { padding: 0; }
+      .hero p { color: black; }
+      .hero::after, nav { display: none; }
+      main { margin: 0; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="white">
+            <path d="M16 7C18 17 22 21 32 23C22 25 18 29 16 39C14 29 10 25 0 23C10 21 14 17 16 7Z"/>
+            <path d="M30 0C31 5 34 8 39 9C34 10 31 13 30 18C29 13 26 10 21 9C26 8 29 5 30 0Z"/>
+          </svg>
+        </span>
+        ToolDesk
+      </div>
+      <h1>Privacy Policy</h1>
+      <p>How ToolDesk handles your information</p>
+    </div>
+  </header>
+  <main>
+    <article class="card">
+      <p class="date">Effective date: [30-12-2026]</p>
+      <p class="intro">ToolDesk provides document scanning, PDF, image, text and QR tools. This policy explains how the app accesses and handles information when you use those tools.</p>
+      <nav aria-label="On this page">
+        <a href="#access">Information</a>
+        <a href="#processing">Processing</a>
+        <a href="#services">Services</a>
+        <a href="#sharing">Sharing</a>
+        <a href="#retention">Retention</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <section id="access">
+        <h2>Information the app accesses</h2>
+        <p>When you choose a tool, ToolDesk accesses the images, PDFs, documents or text you select to perform the requested action. Camera access is used when you choose a camera scan or QR scanning feature.</p>
+        <p>Content can include personal information if it appears in your files or QR codes. Some QR content may contain contact details or other sensitive information. Only select or scan content you have permission to use.</p>
+      </section>
+      <section id="processing">
+        <h2>Processing and local storage</h2>
+        <p>ToolDesk uses selected content to create the output you request, such as a PDF, edited image or extracted text. The current app performs its OCR and file editing on the device.</p>
+        <p>The app may keep temporary processing files, downloaded language models and local history entries on the device. History can include file names, output locations and scanned QR content. Saved outputs remain in the location you choose.</p>
+      </section>
+      <section id="services">
+        <h2>Internet access and third-party services</h2>
+        <p>Some features use Google Play services or ML Kit components for document scanning, barcode recognition, image processing or translation. Models or scanner components may be downloaded when needed, which requires an internet connection.</p>
+        <p>Google’s ML Kit SDK may collect technical information such as device and app information, installation identifiers and performance metrics for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> for details.</p>
+      </section>
+      <section id="sharing">
+        <h2>Sharing and file providers</h2>
+        <p>When you choose to share a file or text, the receiving app gets the content you choose to share. A file provider you select may store or sync files according to its own policy. Review that provider’s settings and privacy terms.</p>
+      </section>
+      <section id="retention">
+        <h2>Retention and deletion</h2>
+        <p>You can remove history entries using the app’s history controls. Removing history may leave exported files in their saved locations. Delete those files using your file manager or document provider.</p>
+        <p>You can also remove app data and temporary files through Android’s app settings. This may remove local history and downloaded models. Files saved outside the app may remain.</p>
+      </section>
+      <section id="children">
+        <h2>Children’s privacy</h2>
+        <p>ToolDesk is a general-purpose productivity app. If you have a question about a child’s information or the app’s handling of it, contact the developer using the details below.</p>
+      </section>
+      <section id="changes">
+        <h2>Changes to this policy</h2>
+        <p>We may update this policy when app features or data practices change. The effective date at the top of this page indicates the latest version.</p>
+      </section>
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Developer: [GalaxyNova]</p>
+        <p>Privacy email: <a href="mailto:shoaibakram067@gmail.com">[shoaibakram067@gmail.com]</a></p>
+      </section>
+    </article>
+    <footer>ToolDesk · Privacy Policy</footer>
+  </main>
+</body>
+</html>
